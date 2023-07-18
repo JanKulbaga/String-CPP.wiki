@@ -23,4 +23,4 @@ HelloHelloHello
 `size_t num`
 
 ### Return type
-A new string whose value is num times the value of string.
+*this
