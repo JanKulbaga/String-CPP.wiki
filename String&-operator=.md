@@ -28,5 +28,5 @@ other.m_Data == nullptr -> std::invalid_argument();
 ```
 
 ### Return value
-`*this`
+*this
 
