@@ -31,4 +31,4 @@ Hello is less than or equal to World
 `const String& s2`
 
 ### Return value
-_true_ if the condition holds, and _false_ otherwise.
+**true** if the condition holds, and _false_ otherwise.
