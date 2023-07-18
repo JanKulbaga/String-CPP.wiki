@@ -10,10 +10,10 @@ Strings can be created with `operator =` or using the `String()` constructor:
 
 int main()
 {
-    String string1 = "Hello World";
-    String string2 = 'H';
-    String string3("Hello World");
-    String string4('H');
+    String s1 = "Hello World";
+    String s2 = 'H';
+    String s3("Hello World");
+    String s4('H');
     return 0;
 }
 ```
@@ -25,9 +25,9 @@ There are two ways to access an individual character in a string. The first is t
 
 int main()
 {
-    String string1 = "Hello World";
-    char& c = string1.charAt(1); // gives value 'e'
-    char& c1 = string[1]; // gives value 'e'
+    String s1 = "Hello World";
+    char& c = s1.charAt(1); // gives value 'e'
+    char& c1 = s[1]; // gives value 'e'
     return 0;
 }
 ```
