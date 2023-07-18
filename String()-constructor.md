@@ -15,7 +15,9 @@ int main()
 
 ### Parameters
 `const char* const str`
+
 `char c`
+
 `const String& other`
 
 ### Return value
