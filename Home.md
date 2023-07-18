@@ -2,7 +2,7 @@
 The `String` object is used to represent and manipulate a sequence of characters
 
 ### Description
-Strings are useful for holding data that can be represented in text form. Some of the most-used operations on strings are to check their `length()`, to build and concatenate them using the `+` or `+=` string operators, checking for the existence of a specific substring with the `find()` method, extracting substrings with the `substring()` method or can be transformed into lowercase or uppercase letters using the methods `lower()` and `upper()`. 
+Strings are useful for holding data that can be represented in text form. Some of the most-used operations on strings are to check their `length()`, to build and concatenate them using the [+](https://github.com/JanKulbaga/String-CPP/wiki/String-operator-concatenation) or `+=` string operators, checking for the existence of a specific substring with the `find()` method, extracting substrings with the `substring()` method or can be transformed into lowercase or uppercase letters using the methods `lower()` and `upper()`. 
 
 ### Creating strings
 Strings can be created with [operator=](https://github.com/JanKulbaga/String-CPP/wiki/String&-operator=) or using the [String()](https://github.com/JanKulbaga/String-CPP/wiki/String()-constructor) constructor:
