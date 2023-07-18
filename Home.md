@@ -50,7 +50,7 @@ int main()
     s1 = "a";
     s2 = "a";
     if (s1 == s2)
-        std::cout << s1 << " and " << s2 << " are equal" << "\n";
+        std::cout << s1 << " and " << s2 << " are equal\n";
     return 0;
 }
 ```
