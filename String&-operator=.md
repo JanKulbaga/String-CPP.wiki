@@ -23,8 +23,8 @@ int main()
 
 ### Exception
 ```cpp
-str == nullptr -> std::invalid_argument()
-other.m_Data == nullptr -> std::invalid_argument()
+str == nullptr -> std::invalid_argument();
+other.m_Data == nullptr -> std::invalid_argument();
 ```
 
 ### Return value
