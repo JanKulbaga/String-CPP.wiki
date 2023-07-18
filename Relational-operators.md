@@ -5,6 +5,7 @@ Performs the appropriate comparison operation between the string objects s1 and 
 ```cpp
 #include <ostream>
 #include "src/String.h"
+
 int main()
 {
     String s = "Hello";
