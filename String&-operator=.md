@@ -4,6 +4,7 @@ Assignment operator assigns a new value to the string.
 ### Example
 ```cpp
 #include "src/String.h"
+
 int main()
 {
     String s, s1, s2;
