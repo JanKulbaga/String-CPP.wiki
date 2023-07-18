@@ -17,3 +17,20 @@ int main()
     return 0;
 }
 ```
+
+### Character access
+There are two ways to access an individual character in a string. The first is the `charAt()` method and second method is to use an `operator []`:
+```C++
+#include "String.h"
+
+int main()
+{
+    String string1 = "Hello World";
+    char& c = string1.charAt(1); // gives value 'e'
+    char& c1 = string[1]; // gives value 'e'
+    return 0;
+}
+```
+
+
+
