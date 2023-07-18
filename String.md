@@ -6,7 +6,7 @@ Strings are useful for holding data that can be represented in text form. Some o
 
 ### Creating strings
 Strings can be created with `operator =` or using the `String()` constructor:
-```C++
+```cpp
 #include "src/String.h"
 
 int main()
@@ -21,7 +21,7 @@ int main()
 
 ### Character access
 There are two ways to access an individual character in a string. The first is the `charAt()` method and second method is to use an `operator []`:
-```C++
+```cpp
 #include "src/String.h"
 
 int main()
@@ -35,7 +35,7 @@ int main()
 
 ### Comparing strings
 Use comparison operators to compare strings:
-```C++
+```cpp
 #include <ostream>
 #include "src/String.h"
 
@@ -53,5 +53,11 @@ int main()
         std::cout << s1 << " and " << s2 << " are equal" << "\n";
     return 0;
 }
+```
+Output:
+```shell
+a is less than b
+b is greater than a
+a and a are equal
 ```
 
