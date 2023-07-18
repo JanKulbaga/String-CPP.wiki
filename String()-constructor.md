@@ -4,6 +4,7 @@ The `String()` constructor creates and instance of String class.
 ### Example
 ```cpp
 #include "src/String.h"
+
 int main()
 {
     String s("Hello World");
