@@ -1,5 +1,5 @@
 # String
 The `String` object is used to represent and manipulate a sequence of characters
 
-## Description
+### Description
 Strings are useful for holding data that can be represented in text form. Some of the most-used operations on strings are to check their `length()`, to build and concatenate them using the `+` and `+=` string operators, extracting substrings with the `substring()` method.
