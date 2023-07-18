@@ -34,7 +34,7 @@ int main()
 ```
 
 ### Comparing strings
-Use relational operators to compare strings:
+Use [relational operators](https://github.com/JanKulbaga/String-CPP/wiki/Relational-operators) to compare strings:
 ```cpp
 #include <ostream>
 #include "src/String.h"
