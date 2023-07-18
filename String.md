@@ -5,3 +5,16 @@ Strings are useful for holding data that can be represented in text form. Some o
 
 ### Creating strings
 Strings can be created with `operator =` or using the `String()` constructor:
+```C++
+#include <iostream>
+#include "String.h"
+
+int main()
+{
+    String string1 = "Hello World";
+    String string2 = 'H';
+    String string3("Hello World");
+    String string4('H');
+    return 0;
+}
+```
