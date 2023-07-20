@@ -22,5 +22,5 @@ Hello World
 ### Parameters
 None
 
-### Return type
+### Return value
 A pointer to the c-string representation of the string object's value.
