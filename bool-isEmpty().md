@@ -1,5 +1,5 @@
 # bool isEmpty()
-Returns whether the string is empty (i.e. whether its length is 0).
+Returns whether the string is empty (i.e. whether its [length](https://github.com/JanKulbaga/String-CPP/wiki/size_t-length()) is 0).
 
 ### Example
 ```cpp
