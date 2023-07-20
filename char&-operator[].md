@@ -22,5 +22,5 @@ H
 ### Parameters
 `size_t index`
 
-### Return type
+### Return value
 The character at the specified position in the string.
