@@ -20,7 +20,7 @@ int main()
 ```
 
 ### Character access
-There are two ways to access an individual character in a string. The first is the `charAt()` method and second method is to use an `operator []`:
+There are two ways to access an individual character in a string. The first is the [charAt()](https://github.com/JanKulbaga/String-CPP/wiki/char&-charAt()) method and second method is to use an [operator []](https://github.com/JanKulbaga/String-CPP/wiki/char&-operator%5B%5D):
 ```cpp
 #include "src/String.h"
 
